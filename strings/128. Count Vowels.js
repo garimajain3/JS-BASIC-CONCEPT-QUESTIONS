@@ -1,0 +1,13 @@
+// let a = ['a','e','i','o','u']
+function vowel_count(str){
+    let count = 0
+    for(let i=0;i<=str.length;i++){
+        if(str[i]=='a' || str[i]=='e' || str[i]=='i'  || str[i]=='o' || str[i]=='u' ){
+            count+=1
+        }
+    }
+    console.log(count)
+}
+
+str = "programming"
+vowel_count(str)
