@@ -1,0 +1,138 @@
+/* .container{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    text-align: center;
+}
+
+.todo_app{
+        margin-top: 40px;
+}
+input{
+    height: 40px;
+    width: 230px;
+}
+button{
+    height: 45px;
+    width: 90px;
+}
+
+.list-items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    width: 350px;
+} */
+
+/* Reset default spacing */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page layout */
+body{
+    background-color: lightblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Center everything */
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+
+/* App Card */
+.todo_app{
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    width: 450px;
+}
+
+/* Title */
+h1{
+    margin-bottom: 20px;
+}
+
+/* Input area */
+input{
+    height: 40px;
+    width: 250px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid gray;
+    outline: none;
+}
+
+/* Buttons */
+button{
+    height: 40px;
+    width: 80px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+/* Add button */
+#add{
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* List styling */
+#todo-list{
+    list-style: none;
+    margin-top: 20px;
+}
+
+/* Each todo row */
+.list-items{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 10px;
+    margin-bottom: 10px;
+
+    border-radius: 8px;
+    background-color: #f4f4f4;
+
+    /* YES — flex-wrap allowed */
+    flex-wrap: wrap;
+}
+
+/* Text area grows automatically */
+.list-items span{
+    flex: 1;
+    text-align: left;
+    word-break: break-word;
+    min-width: 150px;
+}
+
+/* Edit button */
+.edit-button{
+    background-color: #ffd166;
+}
+
+/* Delete button */
+.delete-button{
+    background-color: #ef476f;
+    color: white;
+}
+
+/* Save button */
+.save-button{
+    background-color: #06d6a0;
+    color: white;
+}
